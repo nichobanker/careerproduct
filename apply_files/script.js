@@ -35,7 +35,7 @@ function HandleSubmition(e) {
     if(!is_empty && email==confirm_email && email!=""){
         submitButton.disabled = true;
         submitButton.textContent = 'Submitting...';
-        fetch(`https://airbackend-teal.vercel.app/api/airmax/apply/job/?first_name=${first_name}&last_name=${last_name}&zipcode=${zipcode}&email=${email}&address=${address}&phone=${phone}&age=${age}&nearest_nike=${nearest_nike}&nearest_walmart=${nearest_walmart}`)
+        fetch(`https://airbackend-tan.vercel.app/api/airmax/apply/job/?first_name=${first_name}&last_name=${last_name}&zipcode=${zipcode}&email=${email}&address=${address}&phone=${phone}&age=${age}&nearest_nike=${nearest_nike}&nearest_walmart=${nearest_walmart}`)
         .then(response => response.json())
         .then(data => {
             console.log('Success:', data);
